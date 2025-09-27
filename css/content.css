@@ -1,0 +1,10 @@
+.content {
+    position: absolute;
+    top: var(--height-header);
+    left: var(--width-menu);
+    width: var(--width-main);
+    height: var(--height-content);
+    background: var(--color-lightgrey);
+    font-size: var(--font-size-p);
+    padding: 20px;
+}

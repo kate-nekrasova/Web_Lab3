@@ -1,0 +1,10 @@
+.additional {
+    position: absolute;
+     top: calc(var(--height-header) + var(--height-content));
+    left: var(--width-menu);
+    width: var(--width-main);
+    height: var(--height-additional);
+    background: var(--color-lightgrey);
+    text-align: center;
+    line-height: var(--height-additional);
+}

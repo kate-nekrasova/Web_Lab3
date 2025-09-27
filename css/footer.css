@@ -1,0 +1,11 @@
+.footer {
+    position: absolute;
+    top: calc(var(--height-header) + var(--height-content) + var(--height-additional));
+    left: var(--width-menu);
+    width: var(--width-main);
+    height: var(--height-footer);
+    background: var(--color-white);
+    color: var(--color-lightgrey);
+    text-align: center;
+    line-height: var(--height-footer);
+}

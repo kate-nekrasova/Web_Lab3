@@ -1,0 +1,16 @@
+.menu {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: var(--width-menu);
+    height: var(--height-menu);
+    background: var(--color-navy);
+    color: var(--color-white);
+    padding: 20px;
+}
+.menu a {
+    color: var(--color-white);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+}

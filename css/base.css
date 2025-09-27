@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap");
+
+@font-face {
+    font-family: "CrimsonText";
+    src: url("fonts/CrimsonText-Regular.ttf");
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --color-navy: #2E3348;
+    --color-lightgrey: #F5F5F5;
+    --color-white: #FFFFFF;
+    --color-black: #111111;
+
+    --font-family: "Crimson Text", serif;
+    --font-size-h1: 64px;
+    --font-size-h2: 30px;
+    --font-size-h3: 20px;
+    --font-size-menu: 30px;
+    --font-size-p: 30px;
+
+    --width: 1600px;
+    --height: 1000px;
+
+    --width-menu: 300px;
+    --height-menu: 1000px;
+
+    --width-main: 1300px;
+
+    --height-header: 150px;       
+    --height-content: 550px;      
+    --height-additional: 200px;   
+    --height-footer: 100px;    
+    
+    --spacing-xs: 4px;
+    --spacing-s: 8px;
+    --spacing-m: 16px;
+    --spacing-l: 32px;
+    --spacing-xl: 64px;
+}
